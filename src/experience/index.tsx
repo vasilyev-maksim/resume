@@ -7,10 +7,12 @@ import { Risk } from "./Risk"
 import { SmartSolutions } from "./SmartSolutions"
 import { Reddit } from "./Reddit"
 import { Freelance } from "./Freelance"
+import { Xsolla } from "./Xsolla"
 
 export const Experience: React.FC = () => {
   return (
     <Section title="Experience">
+      <Xsolla />
       <Freelance />
       <Reddit />
       <Ibit />
