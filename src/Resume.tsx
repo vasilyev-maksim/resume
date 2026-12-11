@@ -8,6 +8,7 @@ import { Experience } from "./experience"
 import { HardSkills } from "./HardSkills"
 import { Languages } from "./Languages"
 import { SoftSkills } from "./SoftSkills"
+import { Projects } from "./Projects"
 
 export const Resume: React.FC = () => {
   const name = "Maksim Vasilyev"
@@ -44,8 +45,9 @@ export const Resume: React.FC = () => {
             <Header name={name} jobTitle={jobTitle} />
             <Bio />
             <Experience />
-            <Education />
+            <Projects />
             <Articles />
+            <Education />
           </main>
           <div className="sidebar">
             <Contacts />
@@ -64,6 +66,7 @@ export const Resume: React.FC = () => {
             <HardSkills />
             <SoftSkills />
           </div>
+          <Projects />
           <Articles />
           <Education />
           <Languages />
