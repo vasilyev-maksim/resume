@@ -40,14 +40,14 @@ export const Resume: React.FC = () => {
 
       <body>
         <div className="desktop layout">
-          <div className="left">
+          <main>
             <Header name={name} jobTitle={jobTitle} />
             <Bio />
             <Experience />
             <Education />
             <Articles />
-          </div>
-          <div className="right" style={{ minWidth: "18rem" }}>
+          </main>
+          <div className="sidebar">
             <Contacts />
             <HardSkills />
             <SoftSkills />
@@ -57,16 +57,14 @@ export const Resume: React.FC = () => {
 
         <div className="mobile layout">
           <Header name={name} jobTitle={jobTitle} />
-          <Contacts />
           <Bio />
-          <Articles />
+          <Contacts />
+          <Experience />
           <div className="two columns">
-            <div style={{ marginRight: "5rem", minWidth: "18rem" }}>
-              <HardSkills />
-            </div>
+            <HardSkills />
             <SoftSkills />
           </div>
-          <Experience />
+          <Articles />
           <Education />
           <Languages />
         </div>

@@ -11,7 +11,7 @@ export const Freelance: React.FC = () => {
       position="Solo Front-end Engineer"
       dates={{
         from: "Feb 2025",
-        to: "present",
+        to: "May 2026",
       }}
       techStack={[
         "HTML5 & CSS3",

@@ -5,21 +5,28 @@ import { DevToLink, LinkedInLink, MediumLink, ResumeLink } from "./Links"
 
 export const Contacts: React.FC = () => {
   return (
-    <BulletedList
-      className="contacts"
-      bullets={[
-        "Baku, Azerbaijan",
-        <Phone countryCode="+994" number="107119139" />,
-        {
-          label: "vasilyev.maksim93@gmail.com",
-          href: "mailto:vasilyev.maksim93@gmail.com",
-        },
-        <br />,
-        <MediumLink />,
-        <DevToLink />,
-        <LinkedInLink />,
-        <ResumeLink />,
-      ]}
-    />
+    <div className="contacts">
+      <BulletedList
+        hideBullets
+        bullets={[
+          "Baku, Azerbaijan",
+          <Phone countryCode="+994" number="107119139" />,
+          {
+            label: "vasilyev.maksim93@gmail.com",
+            href: "mailto:vasilyev.maksim93@gmail.com",
+          },
+        ]}
+      />
+
+      <BulletedList
+        hideBullets
+        bullets={[
+          <ResumeLink />,
+          <LinkedInLink />,
+          <MediumLink />,
+          <DevToLink />,
+        ]}
+      />
+    </div>
   )
 }
